@@ -1,0 +1,78 @@
+/* RAG 관련 추가 스타일 */
+.rag-content-preview {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: #666;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: break-word;
+  max-width: 600px;
+}
+
+/* RAG 아이템이 비활성화된 경우 */
+.tool-item.disabled .rag-content-preview {
+  color: #999;
+  opacity: 0.7;
+}
+
+.tool-form textarea {
+  font-family: inherit;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  resize: vertical;
+  min-height: 100px;
+}
+
+.tool-form textarea.error {
+  border-color: #e74c3c;
+}
+
+/* 카테고리 배지 스타일 */
+.tool-meta .tool-category {
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  background-color: #e3f2fd;
+  color: #1976d2;
+}
+
+/* 카테고리별 색상 */
+.tool-item:has(.tool-category:contains("일반")) .tool-category {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.tool-item:has(.tool-category:contains("기술")) .tool-category {
+  background-color: #e3f2fd;
+  color: #1976d2;
+}
+
+.tool-item:has(.tool-category:contains("비즈니스")) .tool-category {
+  background-color: #fce4ec;
+  color: #c2185b;
+}
+
+.tool-item:has(.tool-category:contains("교육")) .tool-category {
+  background-color: #fff3e0;
+  color: #f57c00;
+}
+
+.tool-item:has(.tool-category:contains("의료")) .tool-category {
+  background-color: #f3e5f5;
+  color: #7b1fa2;
+}
+
+.tool-item:has(.tool-category:contains("법률")) .tool-category {
+  background-color: #e0f2f1;
+  color: #00796b;
+}
+
+.tool-item:has(.tool-category:contains("사용자 정의")) .tool-category {
+  background-color: #f5f5f5;
+  color: #616161;
+}
